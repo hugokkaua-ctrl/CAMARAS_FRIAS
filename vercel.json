@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Projetista_Camaras_Frias_Completo.html"
+    }
+  ]
+}
